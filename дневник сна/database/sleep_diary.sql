@@ -2,7 +2,6 @@
 CREATE DATABASE IF NOT EXISTS sleep_diary
 CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
-
 USE sleep_diary;
 
 CREATE TABLE IF NOT EXISTS users (
